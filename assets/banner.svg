@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#58a6ff"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for border -->
+    <linearGradient id="borderGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <!-- Radial glow -->
+    <radialGradient id="glow1" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="70%" r="50%">
+      <stop offset="0%" style="stop-color:#a371f7;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" style="stop-color:#f78166;stop-opacity:0.1"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Animated particles -->
+    <style>
+      @keyframes floatUp {
+        0% { transform: translateY(0) scale(1); opacity: 0; }
+        10% { opacity: 0.6; }
+        90% { opacity: 0.3; }
+        100% { transform: translateY(-300px) scale(0.5); opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.4; }
+        50% { opacity: 0.8; }
+      }
+      @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes shimmer {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(100%); }
+      }
+      .particle {
+        animation: floatUp 20s infinite ease-in;
+      }
+      .pulse-ring {
+        animation: pulse 3s infinite ease-in-out;
+      }
+      .rotating {
+        animation: rotate 30s infinite linear;
+        transform-origin: center;
+      }
+      .shimmer {
+        animation: shimmer 3s infinite ease-in-out;
+      }
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#bgGradient)"/>
+  
+  <!-- Glow effects (background, behind text) -->
+  <ellipse cx="240" cy="84" rx="200" ry="120" fill="url(#glow1)"/>
+  <ellipse cx="960" cy="196" rx="250" ry="150" fill="url(#glow2)"/>
+  <ellipse cx="600" cy="140" rx="350" ry="180" fill="url(#glow3)"/>
+  
+  <!-- Animated floating particles (background) -->
+  <g opacity="0.5">
+    <circle class="particle" cx="100" cy="280" r="3" fill="#58a6ff" style="animation-delay: 0s; animation-duration: 18s;"/>
+    <circle class="particle" cx="200" cy="280" r="2" fill="#a371f7" style="animation-delay: 2s; animation-duration: 22s;"/>
+    <circle class="particle" cx="300" cy="280" r="4" fill="#f78166" style="animation-delay: 4s; animation-duration: 16s;"/>
+    <circle class="particle" cx="400" cy="280" r="2" fill="#58a6ff" style="animation-delay: 1s; animation-duration: 20s;"/>
+    <circle class="particle" cx="500" cy="280" r="3" fill="#a371f7" style="animation-delay: 3s; animation-duration: 19s;"/>
+    <circle class="particle" cx="600" cy="280" r="2" fill="#f78166" style="animation-delay: 5s; animation-duration: 21s;"/>
+    <circle class="particle" cx="700" cy="280" r="4" fill="#58a6ff" style="animation-delay: 2s; animation-duration: 17s;"/>
+    <circle class="particle" cx="800" cy="280" r="2" fill="#a371f7" style="animation-delay: 6s; animation-duration: 23s;"/>
+    <circle class="particle" cx="900" cy="280" r="3" fill="#f78166" style="animation-delay: 1s; animation-duration: 18s;"/>
+    <circle class="particle" cx="1000" cy="280" r="2" fill="#58a6ff" style="animation-delay: 4s; animation-duration: 20s;"/>
+    <circle class="particle" cx="1100" cy="280" r="3" fill="#a371f7" style="animation-delay: 3s; animation-duration: 19s;"/>
+    <circle class="particle" cx="150" cy="280" r="2" fill="#f78166" style="animation-delay: 7s; animation-duration: 22s;"/>
+    <circle class="particle" cx="250" cy="280" r="3" fill="#58a6ff" style="animation-delay: 5s; animation-duration: 16s;"/>
+    <circle class="particle" cx="350" cy="280" r="2" fill="#a371f7" style="animation-delay: 8s; animation-duration: 21s;"/>
+    <circle class="particle" cx="450" cy="280" r="4" fill="#f78166" style="animation-delay: 2s; animation-duration: 17s;"/>
+  </g>
+  
+  <!-- Animated geometric shapes (background, subtle) -->
+  <g class="rotating" opacity="0.08">
+    <polygon points="600,50 620,100 670,100 630,130 640,180 600,150 560,180 570,130 530,100 580,100" fill="#58a6ff"/>
+    <polygon points="600,180 615,215 655,215 625,240 632,280 600,255 568,280 575,240 545,215 585,215" fill="#a371f7"/>
+  </g>
+  
+  <!-- Another rotating element -->
+  <g class="rotating" opacity="0.05" style="animation-duration: 40s; animation-direction: reverse;">
+    <circle cx="200" cy="200" r="60" fill="none" stroke="#58a6ff" stroke-width="1" stroke-dasharray="10,5"/>
+    <circle cx="1000" cy="80" r="40" fill="none" stroke="#a371f7" stroke-width="1" stroke-dasharray="8,4"/>
+  </g>
+  
+  <!-- Circuit/connection lines (animated, background) -->
+  <g opacity="0.1" stroke="#58a6ff" stroke-width="0.5" fill="none">
+    <path d="M0,140 Q300,80 600,140 T1200,140" class="shimmer" style="stroke-dasharray: 2000; stroke-dashoffset: 0;"/>
+    <path d="M0,180 Q300,220 600,180 T1200,180" class="shimmer" style="stroke-dasharray: 2000; stroke-dashoffset: 1000; animation-delay: 1.5s; stroke: #a371f7;"/>
+  </g>
+  
+  <!-- Decorative corner accents (static, subtle) -->
+  <g stroke="url(#borderGradient)" stroke-width="1" fill="none" opacity="0.3">
+    <path d="M30,30 h60 M30,30 v60"/>
+    <path d="M1170,30 h-60 M1170,30 v60"/>
+    <path d="M30,250 h60 M30,250 v-60"/>
+    <path d="M1170,250 h-60 M1170,250 v-60"/>
+  </g>
+  
+  <!-- Foreground: Title and Subtitle (always on top, no overlap) -->
+  <g>
+    <!-- Title -->
+    <text x="600" y="115" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="48" 
+          font-weight="800" 
+          text-anchor="middle" 
+          fill="url(#titleGradient)"
+          dominant-baseline="middle"
+          letter-spacing="0.5px">
+      Awesome SSL/TLS Certificate Automation
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="168" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="20" 
+          font-weight="400" 
+          text-anchor="middle" 
+          fill="url(#subtitleGradient)"
+          dominant-baseline="middle"
+          letter-spacing="0.3px">
+      Curated list of SaaS platforms &amp; open-source tools for automated certificate lifecycle management
+    </text>
+    
+    <!-- Decorative separator line -->
+    <line x1="450" y1="195" x2="750" y2="195" 
+          stroke="url(#borderGradient)" 
+          stroke-width="2" 
+          stroke-linecap="round"
+          opacity="0.6"/>
+    
+    <!-- Category badges -->
+    <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">
+      <text x="470" y="225" text-anchor="middle" fill="#8b949e">🔐 ACME Clients</text>
+      <text x="600" y="225" text-anchor="middle" fill="#8b949e">☸️ Kubernetes</text>
+      <text x="730" y="225" text-anchor="middle" fill="#8b949e">🏗️ Private PKI</text>
+      <text x="860" y="225" text-anchor="middle" fill="#8b949e">📊 Monitoring</text>
+    </g>
+    
+    <!-- Version/date badge -->
+    <text x="600" y="255" 
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+          font-size="11" 
+          font-weight="500" 
+          text-anchor="middle" 
+          fill="#6e7681"
+          dominant-baseline="middle">
+      Updated December 2026 • Community Curated
+    </text>
+  </g>
+</svg>
