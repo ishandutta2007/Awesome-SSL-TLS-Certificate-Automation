@@ -48,7 +48,7 @@ The **SSL/TLS Certificate Automation market** is estimated at **$4.2B+ (2024)** 
 
 ## 🔧 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|--------|-------------|
 | **[Caddy](https://github.com/caddyserver/caddy)** | [![Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers) | Modern, memory-safe web server and reverse proxy that provisions and renews TLS certificates automatically by default with zero configuration. |
 | **[mkcert](https://github.com/FiloSottile/mkcert)** | [![Stars](https://img.shields.io/github/stars/FiloSottile/mkcert?style=social&color=white)](https://github.com/FiloSottile/mkcert/stargazers) | Zero-config open-source CLI tool for creating locally trusted development TLS certificates without browser security warnings. |
@@ -75,7 +75,7 @@ The **SSL/TLS Certificate Automation market** is estimated at **$4.2B+ (2024)** 
 | **[Lemur (Netflix)](https://github.com/netflix/lemur)** | [![Stars](https://img.shields.io/github/stars/netflix/lemur?style=social&color=white)](https://github.com/netflix/lemur/stargazers) | Open-source certificate management and orchestration framework tracking certificate ownership and expiration across cloud accounts. |
 | **[x509-certificate-exporter](https://github.com/enp/x509-certificate-exporter)** | [![Stars](https://img.shields.io/github/stars/enp/x509-certificate-exporter?style=social&color=white)](https://github.com/enp/x509-certificate-exporter/stargazers) | Open-source Prometheus exporter that monitors SSL/TLS certificates in files, Kubernetes secrets, and PEM bundles to alert before expiration. |
 
-> **Table sorted by GitHub stars (descending).** Star badges link to each project's stargazers page. Star counts as of December 2026.
+> **Table sorted by GitHub_Stars (descending).** Stars_Badges link to each project's stargazers page. Stars_Counts as of December 2026.
 
 ### 🛠️ Additional Strong Open-Source Options
 
